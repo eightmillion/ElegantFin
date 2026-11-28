@@ -6735,6 +6735,63 @@ body:has(
 
 
 /* =========================================================
+   Bundled from: Theme/ElegantFin-theme-eightmillion-season.css
+   ========================================================= */
+
+/* =========================================================
+   Season detail — compact desktop content, preserve series logo
+   ========================================================= */
+@media (min-width: 1200px) {
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .detailRibbon {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .detailPagePrimaryContainer {
+        align-content: start !important;
+    }
+
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .detailRibbon .nameContainer {
+        padding-top: 6.5rem !important;
+    }
+
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .detailSectionContent {
+        min-height: 0 !important;
+        align-content: start !important;
+    }
+
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .itemDetailsGroup {
+        margin-top: .5rem !important;
+    }
+
+    /* Close the gap to episodes when no credit rows are present. */
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    #listChildrenCollapsible {
+        margin-top: -3rem !important;
+    }
+
+    /* Protect Writer and other details from overlap with episode cards. */
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"]):has(
+        .itemDetailsGroup:not(.hide) .detailsGroupItem
+    )
+    #listChildrenCollapsible {
+        margin-top: 0 !important;
+    }
+}
+
+/* =========================================================
    Bundled from: Theme/ElegantFin-theme-eightmillion-series.css
    ========================================================= */
 
@@ -7483,7 +7540,7 @@ body:has(
         display: block !important;
         position: absolute !important;
         z-index: 3 !important;
-        top: calc(44vh + 80px) !important;
+        top: calc(38vh + 40px) !important;
         left: var(--sidePadding) !important;
         width: min(36rem, 40vw) !important;
         height: 11rem !important;
@@ -7508,7 +7565,7 @@ body:has(
         height: auto !important;
         min-height: 0 !important;
         margin: 0 !important;
-        padding: calc(54vh + 80px) 0 0 !important;
+        padding: calc(48vh + 40px) 0 0 !important;
         background: transparent !important;
         text-align: left !important;
     }
@@ -7625,7 +7682,7 @@ body:has(
         width: calc(100% - 8rem) !important;
         min-width: 0 !important;
         max-width: none !important;
-        margin: 44vh 0 0 !important;
+        margin: 42vh 0 0 !important;
         padding: 0 !important;
         background: transparent !important;
         border: 0 !important;
