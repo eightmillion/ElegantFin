@@ -1,0 +1,52 @@
+/* =========================================================
+   Season detail — compact desktop content, preserve series logo
+   ========================================================= */
+@media (min-width: 1200px) {
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .detailRibbon {
+        height: auto !important;
+        min-height: 0 !important;
+    }
+
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .detailPagePrimaryContainer {
+        align-content: start !important;
+    }
+
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .detailRibbon .nameContainer {
+        padding-top: 6.5rem !important;
+    }
+
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .detailSectionContent {
+        min-height: 0 !important;
+        align-content: start !important;
+    }
+
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    .itemDetailsGroup {
+        margin-top: .5rem !important;
+    }
+
+    /* Close the gap to episodes when no credit rows are present. */
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"])
+    #listChildrenCollapsible {
+        margin-top: -3rem !important;
+    }
+
+    /* Protect Writer and other details from overlap with episode cards. */
+    .layout-desktop
+    #itemDetailPage:has(.btnPlaystate[data-type="Season"]):has(
+        .itemDetailsGroup:not(.hide) .detailsGroupItem
+    )
+    #listChildrenCollapsible {
+        margin-top: 0 !important;
+    }
+}
