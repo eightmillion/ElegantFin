@@ -743,7 +743,7 @@
         display: block !important;
         position: absolute !important;
         z-index: 3 !important;
-        top: calc(44vh + 80px) !important;
+        top: calc(38vh + 40px) !important;
         left: var(--sidePadding) !important;
         width: min(36rem, 40vw) !important;
         height: 11rem !important;
@@ -768,7 +768,7 @@
         height: auto !important;
         min-height: 0 !important;
         margin: 0 !important;
-        padding: calc(54vh + 80px) 0 0 !important;
+        padding: calc(48vh + 40px) 0 0 !important;
         background: transparent !important;
         text-align: left !important;
     }
@@ -885,7 +885,7 @@
         width: calc(100% - 8rem) !important;
         min-width: 0 !important;
         max-width: none !important;
-        margin: 44vh 0 0 !important;
+        margin: 42vh 0 0 !important;
         padding: 0 !important;
         background: transparent !important;
         border: 0 !important;
